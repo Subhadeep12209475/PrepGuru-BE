@@ -6,7 +6,9 @@ import dotenv from "dotenv";
 import authRoutes from "./routes/auth.routes.js";
 import problemRoutes from "./routes/problem.routes.js";
 import progressRoutes from "./routes/progress.routes.js";
-import atsRoutes from "./routes/ats.routes.js"; // 🔥 NEW
+import atsRoutes from "./routes/ats.routes.js";     // ATS score + resume parse
+import jdRoutes from "./routes/jd.routes.js";       // 🔥 JD match
+import aiRoutes from "./routes/ai.routes.js";       // 🔥 AI rewrite
 
 dotenv.config();
 
@@ -19,13 +21,16 @@ app.use(cors({
 }));
 
 app.use(express.json());
-app.use(express.urlencoded({ extended: true })); // for form-data
+app.use(express.urlencoded({ extended: true }));
 
 /* ------------------ ROUTES ------------------ */
 app.use("/api/auth", authRoutes);
 app.use("/api/problems", problemRoutes);
 app.use("/api/progress", progressRoutes);
-app.use("/api/ats", atsRoutes); // 🔥 ATS API
+
+app.use("/api/ats", atsRoutes);   // /analyze
+app.use("/api/ats", jdRoutes);    // /jd-match
+app.use("/api/ai", aiRoutes);     // /rewrite
 
 /* ------------------ HEALTH CHECK ------------------ */
 app.get("/", (req, res) => {
