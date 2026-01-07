@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Uploads / runtime files
+uploads/
+
+# Logs
+logs/

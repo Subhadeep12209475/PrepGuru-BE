@@ -1,0 +1,27 @@
+{
+  "software_engineer": [
+    "javascript",
+    "react",
+    "node",
+    "sql",
+    "api",
+    "backend",
+    "frontend",
+    "git",
+    "docker",
+    "aws",
+    "rest",
+    "system"
+  ],
+  "data_scientist": [
+    "python",
+    "pandas",
+    "numpy",
+    "machine",
+    "learning",
+    "sql",
+    "statistics",
+    "model",
+    "analysis"
+  ]
+}
